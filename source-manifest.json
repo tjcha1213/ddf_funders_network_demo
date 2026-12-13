@@ -1,0 +1,15 @@
+{
+  "copiedOn": "2026-12-13",
+  "files": [
+    {
+      "path": "index.html",
+      "source": "https://ddf-constellation.vercel.app/",
+      "sha256": "201bcadf398d75454f8043b8c489a2bd73c6230da05e48049d6fe847b813794d"
+    },
+    {
+      "path": "how-claude-built-this.html",
+      "source": "https://ddf-constellation.vercel.app/how-claude-built-this.html",
+      "sha256": "73bb5f18e21fcafda94746b2fa2b1e685dd01d8cb9a184190705a34bc9202f79"
+    }
+  ]
+}
